@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'NexusBond - Your Digital Relationship Journal',
+  title: 'LoveVault - Your Digital Relationship Journal',
   description: 'A secure, private web application for couples to store memories and get AI-powered relationship insights.',
 };
 

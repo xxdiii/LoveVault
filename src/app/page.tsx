@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { LoginForm } from '@/components/login-form';
-import { NexusBondIcon } from '@/components/icons';
+import { LoveVaultIcon } from '@/components/icons';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
 export default function LoginPage() {
@@ -10,9 +10,9 @@ export default function LoginPage() {
         <Card className="shadow-2xl">
           <CardHeader className="text-center">
             <div className="flex justify-center items-center mb-4">
-              <NexusBondIcon className="h-12 w-12 text-primary" />
+              <LoveVaultIcon className="h-12 w-12 text-primary" />
             </div>
-            <CardTitle className="text-3xl font-headline">NexusBond</CardTitle>
+            <CardTitle className="text-3xl font-headline">LoveVault</CardTitle>
             <CardDescription>Sign in to your shared space</CardDescription>
           </CardHeader>
           <CardContent>

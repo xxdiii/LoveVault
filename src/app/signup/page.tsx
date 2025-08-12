@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { SignupForm } from '@/components/signup-form';
-import { NexusBondIcon } from '@/components/icons';
+import { LoveVaultIcon } from '@/components/icons';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
 export default function SignupPage() {
@@ -10,10 +10,10 @@ export default function SignupPage() {
         <Card className="shadow-2xl">
           <CardHeader className="text-center">
              <div className="flex justify-center items-center mb-4">
-              <NexusBondIcon className="h-12 w-12 text-primary" />
+              <LoveVaultIcon className="h-12 w-12 text-primary" />
             </div>
             <CardTitle className="text-3xl font-headline">Create Your Space</CardTitle>
-            <CardDescription>Join NexusBond with your partner</CardDescription>
+            <CardDescription>Join LoveVault with your partner</CardDescription>
           </CardHeader>
           <CardContent>
             <SignupForm />

@@ -24,7 +24,7 @@ import {
   Lightbulb,
   LogOut,
 } from "lucide-react";
-import { NexusBondIcon } from "./icons";
+import { LoveVaultIcon } from "./icons";
 
 const menuItems = [
   { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
@@ -47,8 +47,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <Sidebar>
         <SidebarHeader>
           <div className="flex items-center gap-2">
-            <NexusBondIcon className="w-8 h-8 text-primary" />
-            <span className="font-semibold text-lg font-headline">NexusBond</span>
+            <LoveVaultIcon className="w-8 h-8 text-primary" />
+            <span className="font-semibold text-lg font-headline">LoveVault</span>
           </div>
         </SidebarHeader>
         <SidebarContent>
@@ -95,8 +95,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <header className="sticky top-0 z-10 flex h-14 items-center gap-4 border-b bg-background/80 backdrop-blur-lg px-4 md:hidden">
           <SidebarTrigger />
            <div className="flex items-center gap-2">
-             <NexusBondIcon className="w-6 h-6 text-primary" />
-            <span className="font-semibold text-lg font-headline">NexusBond</span>
+             <LoveVaultIcon className="w-6 h-6 text-primary" />
+            <span className="font-semibold text-lg font-headline">LoveVault</span>
            </div>
         </header>
         {children}
