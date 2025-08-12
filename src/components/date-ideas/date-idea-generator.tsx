@@ -1,6 +1,8 @@
+
 "use client";
 
-import { useFormState, useFormStatus } from "react-dom";
+import { useFormStatus } from "react-dom";
+import { useActionState, useEffect, useRef } from "react";
 import { generateDateIdeasAction } from "@/app/date-ideas/actions";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
@@ -8,7 +10,6 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Wand2, PartyPopper, Bot } from "lucide-react";
 import { Skeleton } from "../ui/skeleton";
-import { useEffect, useRef } from "react";
 import { useToast } from "@/hooks/use-toast";
 
 const initialState = {
@@ -35,7 +36,7 @@ function SubmitButton() {
 }
 
 export function DateIdeaGenerator() {
-  const [state, formAction] = useFormState(generateDateIdeasAction, initialState);
+  const [state, formAction] = useActionState(generateDateIdeasAction, initialState);
   const formRef = useRef<HTMLFormElement>(null);
   const { toast } = useToast();
 
