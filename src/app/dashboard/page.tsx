@@ -44,9 +44,11 @@ export default function DashboardPage() {
               <h1 className="text-3xl font-headline font-bold">Welcome Back, Alex!</h1>
               <p className="text-muted-foreground">Here's your relationship snapshot.</p>
             </div>
-            <Button>
-              <PlusCircle className="mr-2 h-4 w-4" />
-              Add a Memory
+            <Button asChild>
+              <Link href="/memories/new">
+                <PlusCircle className="mr-2 h-4 w-4" />
+                Add a Memory
+              </Link>
             </Button>
           </div>
 

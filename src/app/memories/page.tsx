@@ -4,6 +4,7 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/componen
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { PlusCircle } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 const memories = [
   { id: 1, title: "Beach Trip to Bali", date: "2024-03-15", category: "Trips", image: "https://placehold.co/600x400.png", hint: "beach trip" },
@@ -26,9 +27,11 @@ export default function MemoriesPage() {
               <h1 className="text-3xl font-headline font-bold">Memory Vault</h1>
               <p className="text-muted-foreground">Your collection of shared moments.</p>
             </div>
-            <Button>
-              <PlusCircle className="mr-2 h-4 w-4" />
-              Add New Memory
+            <Button asChild>
+              <Link href="/memories/new">
+                <PlusCircle className="mr-2 h-4 w-4" />
+                Add New Memory
+              </Link>
             </Button>
           </div>
 
