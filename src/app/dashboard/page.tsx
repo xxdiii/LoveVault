@@ -138,9 +138,9 @@ export default function DashboardPage() {
                         </li>
                     ))}
                   </ul>
-                   <Button variant="outline" className="w-full mt-4">
-                        Add New Date
-                    </Button>
+                  <Button variant="outline" className="w-full mt-4" asChild>
+                    <Link href="/dates/new">Add New Date</Link>
+                  </Button>
                 </CardContent>
               </Card>
             </div>
