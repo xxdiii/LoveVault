@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Separator } from "@/components/ui/separator";
-import { PlusCircle, ArrowRight, Gift, Users, CalendarDays, Archive, TrendingUp } from "lucide-react";
+import { PlusCircle, ArrowRight, Gift, Users, CalendarDays, Archive, TrendingUp, Target, Lightbulb } from "lucide-react";
 import Link from 'next/link';
 
 const stats = [
